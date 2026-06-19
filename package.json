@@ -1,0 +1,13 @@
+{
+  "name": "multipli-vault-v2-audit",
+  "version": "1.0.0",
+  "description": "Independent security review and Foundry PoC suite for Multipli Vault V2 (xUSDC / xBTC.b, Avalanche)",
+  "license": "MIT",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "build": "forge build",
+    "test": "forge test -vv",
+    "test:findings": "forge test --match-path 'test/F0*' -vvv",
+    "test:invariants": "forge test --match-path 'test/H_*' -vvv"
+  }
+}

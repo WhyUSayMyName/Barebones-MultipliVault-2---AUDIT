@@ -1,0 +1,15 @@
+# Foundry
+out/
+cache/
+broadcast/
+lib/
+
+# Env / editor
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+
+# Node
+node_modules/
